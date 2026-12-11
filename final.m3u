@@ -67,26 +67,6 @@ https://petclub-samsungaus.amagi.tv/playlist.m3u8
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" group-title="香港",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-#EXTINF:-1 tvg-id="CGNTVChinese.tw" tvg-name="CGNTV Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台湾",CGNTV Chinese
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="DaliTV.tw" tvg-name="Dali TV" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台湾",Dali TV
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="Good2.tw" tvg-name="Good 2" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台湾",Good 2
-https://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 tvg-id="GoodTV.tw" tvg-name="Good TV (Taiwan)" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台湾",Good TV (Taiwan)
-https://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 tvg-id="HakkaTV.tw" tvg-name="Hakka TV" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="台湾",Hakka TV
-https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us" tvg-name="NTD TV Asia-Pacific" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="台湾",NTD TV Asia-Pacific
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 tvg-id="SupremeMasterTV.tw" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="台湾",Supreme Master TV
-https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw" tvg-name="Taiwan Indigenous TV" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="台湾",Taiwan Indigenous TV
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台湾",TVBS-Asia
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="WXTV.tw" tvg-name="WXTV" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台湾",WXTV
-https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-name="Cartoonito Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="新加坡",Cartoonito Asia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -242,42 +222,6 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk
 https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="翡翠台" tvg-logo="" group-title="香港",翡翠台
 https://cdn.qd.je/163189.php?id=fct
-#EXTINF:-1 tvg-id="" tvg-name="Animax Asia Taiwan" tvg-logo="" group-title="台湾",Animax Asia Taiwan
-https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TVBS" tvg-logo="" group-title="台湾",TVBS
-http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="TVBS新闻" tvg-logo="" group-title="台湾",TVBS新闻
-http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="三立台湾" tvg-logo="" group-title="台湾",三立台湾
-https://epg.pw/stream/79a263b6160e568f6d3cd91417334e5b08f1638bf5990da99c65d94589d35fb7.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="三立新闻" tvg-logo="" group-title="台湾",三立新闻
-https://tv.iill.top/4gtv/229
-#EXTINF:-1 tvg-id="" tvg-name="东森新闻" tvg-logo="" group-title="台湾",东森新闻
-http://4gtv.cnlive.club/channel/n5ca63a3a/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="东森财经新闻" tvg-logo="" group-title="台湾",东森财经新闻
-http://4gtv.cnlive.club/channel/57ce2e74/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="中天新闻" tvg-logo="" group-title="台湾",中天新闻
-http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="中视" tvg-logo="" group-title="台湾",中视
-https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="中视新闻" tvg-logo="" group-title="台湾",中视新闻
-http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="公视" tvg-logo="" group-title="台湾",公视
-https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="华视" tvg-logo="" group-title="台湾",华视
-https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="华视新闻" tvg-logo="" group-title="台湾",华视新闻
-http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="" tvg-name="原住民族电视台" tvg-logo="" group-title="台湾",原住民族电视台
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="台视" tvg-logo="" group-title="台湾",台视
-http://91.226.96.110:5555/TTV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="台视新闻" tvg-logo="" group-title="台湾",台视新闻
-http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="民视" tvg-logo="" group-title="台湾",民视
-https://master.tucableip.com/ftvhd/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="民视新闻" tvg-logo="" group-title="台湾",民视新闻
-http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="" group-title="美国新闻",CNN
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Fox Business" tvg-logo="" group-title="美国新闻",Fox Business
@@ -295,3 +239,47 @@ https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sky News" tvg-logo="" group-title="英国新闻",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS" group-title="台湾",TVBS
+https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="台湾",TVBS新闻
+http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+#EXTINF:-1 tvg-name="三立台湾" group-title="台湾",三立台湾
+https://cdn.iptv8k.top/dl/jrys.php?id=269&time=20240926215313&ip=111.229.253.40
+#EXTINF:-1 tvg-name="三立新闻" group-title="台湾",三立新闻
+https://cdn.iptv8k.top/dl/jrys.php?id=273&time=20240926215313&ip=111.229.253.40
+#EXTINF:-1 tvg-name="中天新闻" group-title="台湾",中天新闻
+http://cdn.iptv8k.top/dl/jspd.php?id=1
+#EXTINF:-1 tvg-name="中视" group-title="台湾",中视
+https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+#EXTINF:-1 tvg-name="公视" group-title="台湾",公视
+https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+#EXTINF:-1 tvg-name="华视" group-title="台湾",华视
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="华视新闻" group-title="台湾",华视新闻
+http://45.192.97.170:8880/play/1311.m3u8
+#EXTINF:-1 tvg-name="台视" group-title="台湾",台视
+http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1 tvg-name="台视新闻" group-title="台湾",台视新闻
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 tvg-name="民视" group-title="台湾",民视
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-name="民视新闻" group-title="台湾",民视新闻
+http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw" tvg-name="CGNTV Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台湾",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="DaliTV.tw" tvg-name="Dali TV" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台湾",Dali TV
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="Good2.tw" tvg-name="Good 2" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台湾",Good 2
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="GoodTV.tw" tvg-name="Good TV (Taiwan)" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台湾",Good TV (Taiwan)
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw" tvg-name="Hakka TV" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="台湾",Hakka TV
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw" tvg-name="Taiwan Indigenous TV" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="台湾",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台湾",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="WXTV.tw" tvg-name="WXTV" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台湾",WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="原住民族电视台" tvg-logo="" group-title="台湾",原住民族电视台
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
